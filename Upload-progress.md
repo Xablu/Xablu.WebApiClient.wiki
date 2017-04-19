@@ -8,13 +8,13 @@ Example of usage would be:
 ```c#
 async Task myCall()
 {
-         await apiClient.PostAsync<MultipartFormDataContent, byte[]>(Priority.UserInitiated, uri.Resolve(), content, HandleUploadProgress).ConfigureAwait(false);
+   await apiClient.PostAsync<MultipartFormDataContent, byte[]>(Priority.UserInitiated, uri.Resolve(), content, HandleUploadProgress).ConfigureAwait(false);
 }  
 
 void HandleUploadProgress(long bytes, long totalBytes, long totalBytesExpected)
 {
-            float percentage = ((float)totalBytes / (float)totalBytesExpected) * 100f;
+   float percentage = ((float)totalBytes / (float)totalBytesExpected) * 100f;
 
-            UpdateThings(percentage);
+   UpdateThings(percentage);
 }
 ```
