@@ -9,3 +9,6 @@ Register Android Handler in MvvmCross
 ```c#
 Mvx.RegisterSingleton<IWebApiClient>(new WebApiClient(Settings.ApiBaseUrl, () => new AndroidClientHandler()));
 ```
+
+After this registration your able to use the WebApiClient in it's basic form like this:
+
