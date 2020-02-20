@@ -4,7 +4,7 @@ The WebApiClient comes with a sample mobile application which includes an API th
 ## Getting started
 For the application to run correctly the API should be running on your local machine. The following steps should help you setup the API.
 
-NOTE: Be sure to have .Net Core framework installed in Visual Studio
+> **NOTE:** Be sure to have .Net Core framework installed in Visual Studio. 
 __________________________________________________
 ### Step 1
 __________________________________________________
