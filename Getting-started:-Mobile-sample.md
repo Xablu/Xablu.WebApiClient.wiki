@@ -5,13 +5,13 @@ The WebApiClient comes with a sample mobile application which includes an API th
 For the application to run correctly the API should be running on your local machine. The following steps should help you setup the API.
 
 ### Step 1
-_________________________________________________
+--------------------------------
 - Open the project.
 - Select **option** on the booksQL.API project.
 - Copy the “**root directory**”. 
 
+<img width="500" alt="Step 2 terminal command line" src="https://user-images.githubusercontent.com/22239299/74955174-88cd9c00-5404-11ea-81e1-354990a030fb.png">
 
-__________________________________________________
 
 ### Step 2
 __________________________________________________
