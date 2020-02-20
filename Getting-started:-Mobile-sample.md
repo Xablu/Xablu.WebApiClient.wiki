@@ -10,7 +10,6 @@ _________________________________________________
 - Select **option** on the booksQL.API project.
 - Copy the “**root directory**”. 
 
-![](https://imgur.com/a/gWtfDSu)
 
 __________________________________________________
 
