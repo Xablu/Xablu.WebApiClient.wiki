@@ -21,8 +21,12 @@ __________________________________________________
 
 <img width="500" alt="Step 2 terminal command line" src="https://user-images.githubusercontent.com/22239299/74955174-88cd9c00-5404-11ea-81e1-354990a030fb.png">
 
-- Type “**dotnet run**” if done correctly the following will be shown:
+
+- Type “**dotnet run**” if done correctly the following will will be shown in the Terminal.
+
 
 <img width="500" alt="step 2 terminal result" src="https://user-images.githubusercontent.com/22239299/74955198-92570400-5404-11ea-8166-8cdc515181b1.png">
 
-When the API is running you are able to run the BooksQL sample application either on iOS or Android. 
+__________________________________________________
+
+When the API is running you can run the BooksQL mobile sample application on either iOS or Android. You can navigate to any API service you like by selecting this in the side navigation menu.
